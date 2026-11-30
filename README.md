@@ -68,6 +68,7 @@ Skills and plugins that extend AI coding agents (Claude Code, Cursor, Codex) for
 - [Litmaps](https://www.litmaps.com/) - Dynamic citation maps for literature discovery. Tracks research lineages and finds gaps.
 - [OpenAlex](https://openalex.org/) - Free, open catalog of the global research system. 250M+ works with rich metadata and API access.
 - [Inciteful](https://inciteful.xyz/) - Free tool to build a network of academic papers and analyze citation patterns.
+- - [JournalCompass](https://journalcompass.com/) - Free bilingual journal finder covering 43,499 journals with CAS分区, impact factor, review time, APC, and an AI matching assistant.
 
 ## Citation Management
 
